@@ -12,10 +12,10 @@
 Summary:        Plugin to configure OpenBox inside LXAppearance
 Name:           lxappearance-obconf
 Version:        0.2.4
-Release:        2
+Release:        3
 Group:          Graphical desktop/Other
 License:        GPLv2+
-Url:            https://lxde.org/
+Url:            https://github.com/lxde/lxappearance-obconf
 #Source0:        hhttps://sourceforge.net/projects/lxde/files/LXAppearance%20Obconf/%{name}-%{version}.tar.xz
 Source0:		https://github.com/lxde/lxappearance-obconf/archive/%{?snapshot:%{commit}}%{!?snapshot:%{version}}/%{name}-%{?snapshot:%{commit}}%{!?snapshot:%{version}}.tar.gz
 
